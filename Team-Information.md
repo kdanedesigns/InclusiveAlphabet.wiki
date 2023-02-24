@@ -7,13 +7,13 @@
   </tr>
   <tr>
     <td>Alas Ali</td>
-    <td></td>
-    <td></td>
+    <td>TBD</td>
+    <td>TBD</td>
   </tr>
   <tr>
     <td>Annelise Blanchard</td>
-    <td></td>
-    <td></td>
+    <td>TBD</td>
+    <td>TBD</td>
   </tr>
   <tr>
     <td>Donald Mains</td>
@@ -26,7 +26,12 @@
     <td>kdpcapstone@gmail.com</td>
   </tr>
   <tr>
-    <td>Kyle Bastien (Technical Mentor)</td>
+    <td>TBD</td>
+    <td>TBD</td>
+    <td>TBD</td>
+  </tr>
+  <tr>
+    <td>Kyle Bastien (Technical Advisor)</td>
     <td>KyleBastien</td>
     <td>kyle.bastien@seattlecolleges.edu</td>
   </tr>
