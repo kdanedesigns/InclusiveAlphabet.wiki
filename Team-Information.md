@@ -12,8 +12,8 @@
   </tr>
   <tr>
     <td>Annelise Blanchard</td>
-    <td>TBD</td>
-    <td>TBD</td>
+    <td>Annelisebx</td>
+    <td>annelisebx@gmail.com</td>
   </tr>
   <tr>
     <td>Donald Mains</td>
