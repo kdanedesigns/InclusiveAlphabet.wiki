@@ -60,14 +60,16 @@ tbd
 <br><a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
 <a href="https://react.dev/" target="_blank">React Tutorial</a><br>
 <a href="https://github.com/gitname/react-gh-pages" target="_blank">Deploying a React App to Github Pages (React App created using Create-React-App)</a><br>
-## SVG
-<br><a href="https://www.adobe.com/express/feature/image/convert/svg" target="_blank">Convert image files to SVG files for free</a><br>
+## SVG<br>
+<a href="https://www.adobe.com/express/feature/image/convert/svg" target="_blank">Convert image files to SVG files for free</a><br>
 ## Test Driven Development
 <br><a href="https://www.freecodecamp.org/news/test-driven-development-tutorial-how-to-test-javascript-and-reactjs-app/" target="_blank">How to Test Your JavaScript and ReactJS Applications</a><br>
 ## UI<br>
 <a href="https://colorleap.app/dates" target="_blank">Color Leap - Color Palettes </a><br>
 <a href="https://codepen.io/search/pens?q=input+box" target="_blank">Code Pen</a><br>
 <a href="https://react-bootstrap.github.io/components/alerts" target="_blank">React Bootstrap</a><br>
+## Website<br>
+<a href="https://www.sanity.io/static-websites" target="_blank">What is a Static Website?</a><br>
 
 
 
