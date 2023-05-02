@@ -3,14 +3,23 @@ tbd
 <br>
 ## TECHNICAL 
 ## AWS 
+<br>Amplify
 <br><a href="https://docs.amplify.aws/start/getting-started/installation/q/integration/react/#set-up-frontend" target="_blank">Setting up For Amplify</a><br>
+
+<br>API Gateway
+<a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-call-api.html">Invoking a REST API in Amazon Gateway </a><br>
+<br>Lambda
+<a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a><br>
+<br>EC2
 <a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a><br>
 <a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a><br>
+<br>Route53
+<a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custom domain registered with Route53 - Amazon Simple Storage Service</a><br>
+<br>S3
 <a href="https://github.com/aws-quickstart/quickstart-git2s3">Guide to connecting an S3 bucket to Git</a><br>
 <a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/">How to set up an S3 bucket with HTTPS</a><br>
 <a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
-<a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custome domain registered with Route53 - Amazon Simple Storage Service</a><br>
-<a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a><br>
+
 ## CI and CD
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
 <a href="https://dev.to/stretch0/deploy-your-node-app-to-ec2-with-github-actions-h9a" target="_blank">Learn to deploy to EC2 automatically</a><br>
@@ -39,6 +48,8 @@ tbd
 ## Node.js
 <br><a href="https://www.codecademy.com/learn/learn-node-js" target="_blank">Learn Node.js for free at CodeCademy</a><br>
 <a href="https://www.freecodecamp.org/news/node-js-async-await-tutorial-with-asynchronous-javascript-examples/" target="_blank">Node.js Async Await Tutorial – With Asynchronous JavaScript Examples</a><br>
+## Postman
+<br><a href="http://www.postman.com/" target="_blank">Postman API Platform</a><br>
 ## React.js
 <br><a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
 <a href="https://react.dev/" target="_blank">React Tutorial</a><br>
