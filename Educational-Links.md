@@ -27,6 +27,7 @@ tbd
 
 ## CI and CD
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
+<br><a href="https://aws.amazon.com/blogs/devops/integrating-with-github-actions-ci-cd-pipeline-to-deploy-a-web-app-to-amazon-ec2/" target="_blank">Integrating with GitHub Actions – CI/CD pipeline to deploy a Web App to Amazon EC2 | Amazon Web Services</a><br>
 <a href="https://dev.to/stretch0/deploy-your-node-app-to-ec2-with-github-actions-h9a" target="_blank">Learn to deploy to EC2 automatically</a><br>
 <a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="_blank">How to Setup a CI/CD Pipeline with GitHub Actions and AWS and Elastic Beanstalk</a><br>
 <a href="https://www.youtube.com/watch?v=-rLE4LDZjKc" target="_blank">CI/CD with GitHub actions</a><br>
