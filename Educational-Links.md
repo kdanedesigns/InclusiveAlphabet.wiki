@@ -24,7 +24,6 @@ tbd
 ## Fonts
 <br><a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html
 " target="blank">Creating a custom font in Windows 10</a>
-<br>
 <br><a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a>
 <br>
 ## Keyboard Creation
