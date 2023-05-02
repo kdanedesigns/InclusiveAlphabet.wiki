@@ -6,16 +6,16 @@ tbd
 <br>Amplify
 <br><a href="https://docs.amplify.aws/start/getting-started/installation/q/integration/react/#set-up-frontend" target="_blank">Setting up For Amplify</a><br>
 
-<br>API Gateway
+<br>API Gateway<br>
 <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-call-api.html">Invoking a REST API in Amazon Gateway </a><br>
-<br>Lambda
+<br>Lambda<br>
 <a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a><br>
-<br>EC2
+<br>EC2<br>
 <a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a><br>
 <a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a><br>
-<br>Route53
+<br>Route53<br>
 <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custom domain registered with Route53 - Amazon Simple Storage Service</a><br>
-<br>S3
+<br>S3<br>
 <a href="https://github.com/aws-quickstart/quickstart-git2s3">Guide to connecting an S3 bucket to Git</a><br>
 <a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/">How to set up an S3 bucket with HTTPS</a><br>
 <a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
