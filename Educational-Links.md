@@ -3,6 +3,8 @@ tbd
 <br>
 ## TECHNICAL 
 ## AWS 
+<br><a href="https://docs.amplify.aws/start/getting-started/installation/q/integration/react/#set-up-frontend" target="_blank">Setting up For Amplify</a>
+<br>
 <br><a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
 <br>
 <a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a>
