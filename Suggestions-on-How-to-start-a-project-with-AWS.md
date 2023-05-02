@@ -1,6 +1,9 @@
 Run a Serverless Hello with AWS Lambda
 https://aws.amazon.com/getting-started/hands-on/run-serverless-code/
 
+Quick Start Guide
+https://github.com/aws-quickstart/quickstart-git2s3
+
 Connect your GIT repository to Amazon S3
 https://aws.amazon.com/about-aws/whats-new/2017/09/connect-your-git-repository-to-amazon-s3-and-aws-services-using-webhooks-and-new-quick-start/
 
