@@ -11,6 +11,8 @@ tbd
 <br>
 <a href="https://github.com/aws-quickstart/quickstart-git2s3">Guide to connecting an S3 bucket to Git</a>
 <br>
+<a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/">How to set up an S3 bucket with HTTPS</a>
+<br>
 <a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw">Static Website in S3 using Certificate Manager and Cloudfront</a>
 <br>
 <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custome domain registered with Route53 - Amazon Simple Storage Service</a>
