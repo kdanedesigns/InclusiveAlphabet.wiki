@@ -53,9 +53,11 @@ tbd
 <a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html" target="blank">Creating a custom font in Windows 10</a><br>
 <a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a><br>
 <a href="https://github.com/itgalaxy/webfont" target="blank">Webfont Generator</a><br>
+
 ## Github<br>
 <a href="https://youtu.be/cP0I9w2coGU" target="blank">Github Actions YouTube Tutorial</a><br>
 <a href="https://docs.github.com/en/actions" target="blank">Github Actions</a><br>
+<a href="https://dev.to/stretch0/deploy-your-node-app-to-ec2-with-github-actions-h9a" target="blank">Deploy your Node app to EC2 with Github Actions</a><br>
 <a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="blank">How to set up a CD/CD pipeline with Github Actions and AWS</a><br>
 <a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="blank">Deploying a React App with Github Actions</a><br>
 ## Keyboard Creation<br>
