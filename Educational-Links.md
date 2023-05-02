@@ -42,7 +42,7 @@ tbd
 <a href="https://www.freecodecamp.org/news/node-js-async-await-tutorial-with-asynchronous-javascript-examples/" target="_blank">Node.js Async Await Tutorial – With Asynchronous JavaScript Examples</a><br>
 ## React.js<br>
 <a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
-<a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
+<a href="https://react.dev/" target="_blank">React Tutorial</a><br>
 ## SVG<br>
 <a href="https://www.adobe.com/express/feature/image/convert/svg" target="_blank">Convert image files to SVG files for free</a><br>
 ## Test Driven Development<br>
