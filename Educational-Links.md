@@ -39,6 +39,7 @@ tbd
 ## Github
 <br><a href="https://docs.github.com/en/actions" target="blank">Github Actions</a><br>
 <br><a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="blank">How to set up a CD/CD pipeline with Github Actions and AWS</a><br>
+<br><a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="blank">Deploying a React App with Github Actions</a><br>
 
 ## Keyboard Creation
 <br><a href="https://developer.apple.com/documentation/uikit/keyboards_and_input/creating_a_custom_keyboard" target="blank">Creating a custom keyboard</a>
