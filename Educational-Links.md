@@ -7,19 +7,23 @@ tbd
 <br><a href="https://docs.amplify.aws/start/getting-started/installation/q/integration/react/#set-up-frontend" target="_blank">Setting up For Amplify</a><br>
 
 <br>API Gateway<br>
-<a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-call-api.html">Invoking a REST API in Amazon Gateway </a><br>
+<a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-call-api.html" target="_blank">Invoking a REST API in Amazon Gateway </a><br>
+
+<br>API Gateway<br>
+<a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html" target="_blank">Invoking a REST API in Amazon Gateway </a><br>
+
 <br>Lambda<br>
-<a href="https://docs.aws.amazon.com/lambda/latest/dg/configuration-function-common.html?icmpid=docs_lambda_help#configuration-common-triggers">Configuring Lambda Function options</a><br>
-<a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a><br>
+<a href="https://docs.aws.amazon.com/lambda/latest/dg/configuration-function-common.html?icmpid=docs_lambda_help#configuration-common-triggers" target="_blank">Configuring Lambda Function options</a><br>
+<a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html" target="_blank">Lambda execution environments</a><br>
 <br>EC2<br>
 <a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a><br>
-<a href=https://github.com/KyleBastien/nodejs-to-ec2>Kyles EC2 example</a><br>
+<a href=https://github.com/KyleBastien/nodejs-to-ec2 target="_blank">Kyles EC2 example</a><br>
 <br>Route53<br>
-<a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custom domain registered with Route53 - Amazon Simple Storage Service</a><br>
+<a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html" target="_blank">Configuring a static website using a custom domain registered with Route53 - Amazon Simple Storage Service</a><br>
 <br>S3<br>
-<a href="https://github.com/aws-quickstart/quickstart-git2s3">Guide to connecting an S3 bucket to Git</a><br>
-<a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/">How to set up an S3 bucket with HTTPS</a><br>
-<a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
+<a href="https://github.com/aws-quickstart/quickstart-git2s3" target="_blank">Guide to connecting an S3 bucket to Git</a><br>
+<a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/" target="_blank">How to set up an S3 bucket with HTTPS</a><br>
+<a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw" target="_blank">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
 
 ## CI and CD
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
@@ -31,6 +35,7 @@ tbd
 
 ## Database
 <br><a href="" target="blank">Creating a database</a><br>
+
 ## Encryption
 <br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a><br>
 ## Fonts
