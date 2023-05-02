@@ -30,6 +30,8 @@ tbd
 <a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/" target="_blank">How to set up an S3 bucket with HTTPS</a><br>
 <a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw" target="_blank">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
 <a href="https://www.youtube.com/watch?v=_DRklnnJbig" target="_blank">How to upload files to S3 using Node</a><br>
+<a href="https://github.com/CrimsonPinnacle/cloud-labs/blob/main/automation-labs/aws/aws-s3-bucket-automation.md" target="_blank">Get an S3 bucket without needing special permissions</a><br>
+
 
 
 ## CI and CD<br>
@@ -52,6 +54,7 @@ tbd
 <a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a><br>
 <a href="https://github.com/itgalaxy/webfont" target="blank">Webfont Generator</a><br>
 ## Github<br>
+<a href="https://youtu.be/cP0I9w2coGU" target="blank">Github Actions YouTube Tutorial</a><br>
 <a href="https://docs.github.com/en/actions" target="blank">Github Actions</a><br>
 <a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="blank">How to set up a CD/CD pipeline with Github Actions and AWS</a><br>
 <a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="blank">Deploying a React App with Github Actions</a><br>
