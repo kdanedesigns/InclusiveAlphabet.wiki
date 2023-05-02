@@ -9,6 +9,7 @@ tbd
 <br>API Gateway<br>
 <a href="https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-call-api.html">Invoking a REST API in Amazon Gateway </a><br>
 <br>Lambda<br>
+<a href="https://docs.aws.amazon.com/lambda/latest/dg/configuration-function-common.html?icmpid=docs_lambda_help#configuration-common-triggers">Configuring Lambda Function options</a><br>
 <a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a><br>
 <br>EC2<br>
 <a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a><br>
