@@ -1,6 +1,9 @@
 ## DYSLEXIA
 tbd
 <br>
+## DOCUMENTATION<br>
+<a href="https://files.slack.com/files-pri/T11JCT3RN-F04LF3151HN/image.png" target="_blank">Four Plus One Diagramming</a><br>
+<br>
 ## TECHNICAL 
 ## AWS 
 <br>Amplify
