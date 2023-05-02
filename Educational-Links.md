@@ -20,37 +20,30 @@ tbd
 <a href="https://www.git-tower.com/blog/how-to-write-the-perfect-commit-message/?vgo_ee=95%2FQLXhyMHqB53ITpY6JgUzkASpiHornD%2Fz2wZTd1jg%3D" target="_blank">How to write the perfect commit message</a><br>
 
 ## Database
-<br><a href="" target="blank">Creating a database</a>
-<br>
+<br><a href="" target="blank">Creating a database</a><br>
 ## Encryption
-<br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a>
-<br>
+<br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a><br>
 ## Fonts
-<br><a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html" target="blank">Creating a custom font in Windows 10</a>
-<br><a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a>
-<br>
-<br><a href="https://github.com/itgalaxy/webfont" target="blank">Webfont Generator</a>
-<br>
+<br><a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html" target="blank">Creating a custom font in Windows 10</a><br>
+<a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a><br>
+<a href="https://github.com/itgalaxy/webfont" target="blank">Webfont Generator</a><br>
 ## Github
 <br><a href="https://docs.github.com/en/actions" target="blank">Github Actions</a><br>
-<br><a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="blank">How to set up a CD/CD pipeline with Github Actions and AWS</a><br>
-<br><a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="blank">Deploying a React App with Github Actions</a><br>
-
+<a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="blank">How to set up a CD/CD pipeline with Github Actions and AWS</a><br>
+<a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="blank">Deploying a React App with Github Actions</a><br>
 ## Keyboard Creation
-<br><a href="https://developer.apple.com/documentation/uikit/keyboards_and_input/creating_a_custom_keyboard" target="blank">Creating a custom keyboard</a>
-<br><a href="https://www.androidauthority.com/lets-build-custom-keyboard-android-832362/" target="blank">Creating a custom Android keyboard</a>
-<br>
-## Markdown Language<br>
-<a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
-## Node.js<br>
-<a href="https://www.codecademy.com/learn/learn-node-js" target="_blank">Learn Node.js for free at CodeCademy</a><br>
+<br><a href="https://developer.apple.com/documentation/uikit/keyboards_and_input/creating_a_custom_keyboard" target="blank">Creating a custom keyboard</a><br>
+<a href="https://www.androidauthority.com/lets-build-custom-keyboard-android-832362/" target="blank">Creating a custom Android keyboard</a><br>
+## Markdown Language
+<br><a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
+## Node.js
+<br><a href="https://www.codecademy.com/learn/learn-node-js" target="_blank">Learn Node.js for free at CodeCademy</a><br>
 <a href="https://www.freecodecamp.org/news/node-js-async-await-tutorial-with-asynchronous-javascript-examples/" target="_blank">Node.js Async Await Tutorial – With Asynchronous JavaScript Examples</a><br>
-## React.js<br>
-<a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
+## React.js
+<br><a href="https://www.freecodecamp.org/news/react-js-vs-react-native-whats-the-difference/" target="_blank">React.js vs React Native</a><br>
 <a href="https://react.dev/" target="_blank">React Tutorial</a><br>
 <a href="https://github.com/gitname/react-gh-pages" target="_blank">Deploying a React App to Github Pages (React App created using Create-React-App)</a><br>
-## SVG<br>
-<a href="https://www.adobe.com/express/feature/image/convert/svg" target="_blank">Convert image files to SVG files for free</a><br>
-## Test Driven Development<br>
-<a href="https://www.freecodecamp.org/news/test-driven-development-tutorial-how-to-test-javascript-and-reactjs-app/" target="_blank">How to Test Your JavaScript and ReactJS Applications</a><br>
-
+## SVG
+<br><a href="https://www.adobe.com/express/feature/image/convert/svg" target="_blank">Convert image files to SVG files for free</a><br>
+## Test Driven Development
+<br><a href="https://www.freecodecamp.org/news/test-driven-development-tutorial-how-to-test-javascript-and-reactjs-app/" target="_blank">How to Test Your JavaScript and ReactJS Applications</a><br>
