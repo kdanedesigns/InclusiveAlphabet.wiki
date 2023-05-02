@@ -17,13 +17,16 @@ tbd
 <br>
 <a href="https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html">Configuring a static website using a custome domain registered with Route53 - Amazon Simple Storage Service</a>
 <br>
-
+<a href="https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html">Lambda execution environments</a>
+<br>
 ## CI and CD
 <br><a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
 <a href="https://dev.to/stretch0/deploy-your-node-app-to-ec2-with-github-actions-h9a" target="_blank">Learn to deploy to EC2 automatically</a><br>
 <a href="https://www.freecodecamp.org/news/how-to-setup-a-ci-cd-pipeline-with-github-actions-and-aws/" target="_blank">How to Setup a CI/CD Pipeline with GitHub Actions and AWS and Elastic Beanstalk</a><br>
 <a href="https://www.youtube.com/watch?v=-rLE4LDZjKc" target="_blank">CI/CD with GitHub actions</a><br>
 <a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="_blank">Deploying a React app with GitHub Actions and Amazon S3 bucket</a><br>
+<a href="https://www.git-tower.com/blog/how-to-write-the-perfect-commit-message/?vgo_ee=95%2FQLXhyMHqB53ITpY6JgUzkASpiHornD%2Fz2wZTd1jg%3D" target="_blank">How to write the perfect commit message</a><br>
+
 ## Database
 <br><a href="" target="blank">Creating a database</a>
 <br>
