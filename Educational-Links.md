@@ -25,6 +25,8 @@ tbd
 <br><a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html
 " target="blank">Creating a custom font in Windows 10</a>
 <br>
+<br><a href="https://www.dafont.com/open-dyslexic.font" target="blank">Open Dyslexic Font</a>
+<br>
 ## Keyboard Creation
 <br><a href="https://developer.apple.com/documentation/uikit/keyboards_and_input/creating_a_custom_keyboard" target="blank">Creating a custom keyboard</a>
 <br><a href="https://www.androidauthority.com/lets-build-custom-keyboard-android-832362/" target="blank">Creating a custom Android keyboard</a>
