@@ -29,6 +29,8 @@ tbd
 <a href="https://github.com/aws-quickstart/quickstart-git2s3" target="_blank">Guide to connecting an S3 bucket to Git</a><br>
 <a href="https://thenewstack.io/how-to-set-up-your-s3-bucket-with-https-in-an-hour/" target="_blank">How to set up an S3 bucket with HTTPS</a><br>
 <a href="https://www.youtube.com/watch?v=5uS_rQjQ4Hw" target="_blank">Static Website in S3 using Certificate Manager and Cloudfront</a><br>
+<a href="https://www.youtube.com/watch?v=_DRklnnJbig" target="_blank">How to upload files to S3 using Node</a><br>
+
 
 ## CI and CD<br>
 <a href="https://www.redhat.com/en/topics/devops/what-is-ci-cd" target="_blank">What is CI and CD - redhat.com</a><br>
