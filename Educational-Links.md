@@ -1,7 +1,7 @@
-## Dyslexia
+## DYSLEXIA
 tbd
 <br>
-## Technical 
+## TECHNICAL 
 ## AWS 
 <br><a href="https://github.com/CrimsonPinnacle/cloud-labs/tree/main/compute-labs/aws" target="_blank">Setting up EC2 Instances/Lambda Functions</a>
 <br>
@@ -17,6 +17,14 @@ tbd
 <a href="https://www.youtube.com/watch?v=HVw_NZUhDKs" target="_blank">Deploying a React app with GitHub Actions and Amazon S3 bucket</a><br>
 ## Encryption
 <br><a href="https://gist.github.com/jo/8619441" target="blank">Various Javascript Encryption/Decryption libraries</a>
+<br>
+## Fonts
+<br><a href="https://www.pcworld.com/article/402311/how-to-make-your-own-fonts-with-microsoft-font-maker.html
+" target="blank">Creating a custom font in Windows 10</a>
+<br>
+## Keyboard Creation
+<br><a href="https://developer.apple.com/documentation/uikit/keyboards_and_input/creating_a_custom_keyboard" target="blank">Creating a custom keyboard</a>
+<br><a href="https://www.androidauthority.com/lets-build-custom-keyboard-android-832362/" target="blank">Creating a custom Android keyboard</a>
 <br>
 ## Markdown Language<br>
 <a href="https://www.markdownguide.org" target="_blank">Learn Markdown at markdownguide.org</a><br>
